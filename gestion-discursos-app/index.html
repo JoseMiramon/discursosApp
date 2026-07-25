@@ -1,0 +1,27 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=1.0, user-scalable=no">
+    <title>Gestión de Discursos</title>
+    <link rel="stylesheet" href="css/styles.css">
+</head>
+<body>
+
+<div id="loading"><span>Cargando datos del sistema...</span></div>
+
+<div class="phone-container">
+    <!-- Aquí se inyectan dinámicamente los Bloques Lego -->
+    <div id="app-container"></div>
+</div>
+
+<div id="offline-toast" class="toast-offline">
+    ⚠️ Sin conexión. Los cambios locales se sincronizarán al recuperar la red.
+</div>
+
+<!-- Módulos Javascript -->
+<script src="js/views/discurso.js"></script>
+<script src="js/views/congregacion.js"></script>
+<script src="js/core.js"></script>
+</body>
+</html>
